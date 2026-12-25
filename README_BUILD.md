@@ -35,3 +35,11 @@ gradle build       # Gera build/libs/alienxmod-1.0.0.jar
 pip install pillow
 python tools/generate_alien_x_textures.py
 ```
+
+
+## Novidades da v1.1.0
+- **Imortalidade absoluta por padrão** (`absoluteImmortality = true` em `alienxmod-server.toml`): bloqueia `/kill`, Void (com resgate automático), qualquer dano, fogo, afogamento e efeitos negativos enquanto transformado.
+- **Menu Radial Cósmico (`K`)**: acesso rápido com ícones PNG às 5 habilidades + **Reverter Forma** (teclas `R`, `G`, `V`, `C`, `X` continuam funcionando normalmente).
+- **VFX aprimorados com todas as 20 texturas extras**: Buraco Negro Gargantua (horizonte de eventos, disco de acreção giratório, arco gravitacional, halo e faíscas), Ruptura Dimensional animada nos pontos de origem e destino, Pulso Temporal expansivo e 5 novas partículas.
+- **Voo dinâmico e aura cósmica**: inclinação proporcional à velocidade, flutuação suave, aura/orbe giratório emissivo e rastro estelar.
+- **HUD e tela de debate atualizados**: ícones PNG, indicador `∞ IMORTAL` e fundo estelar.
